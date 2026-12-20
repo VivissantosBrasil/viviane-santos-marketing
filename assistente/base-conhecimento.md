@@ -87,7 +87,7 @@ Viviane Santos é líder de Marketing com mais de 17 anos de experiência em mar
 Liderança de Marketing Digital e Canais LATAM (no site: Coordenadora de Marketing Digital e Canais; escopo funcional de liderança de Marketing Digital e E-commerce LATAM).
 - Estratégia regional de crescimento, receita digital, distribuição, conversão e competitividade dos canais diretos, em portfólio multimarcas (Pullman, Novotel, Mercure, ibis, Swissôtel, Handwritten Collection, JO&JOE).
 - Responsabilidade por iniciativas de geração de receita orgânica nas Américas; gestão de orçamento e fornecedores.
-- POC de chatbot de reservas e atendimento no WhatsApp (2022–2023), depois absorvida pela Digital Factory na França (ver case 12).
+- POC de chatbot de reservas e atendimento no WhatsApp (2022–2023), depois absorvida pela Digital Factory na França (ver case 2).
 - Coordenação de equipes multiculturais com Marketing, E-commerce, Performance, Operações, Franquias, Distribuição e Tecnologia; interface com a Digital Factory na França.
 - Principais frentes: crescimento da participação dos canais diretos em Brasil, Chile, Colômbia e Peru; projeto de redução da disparidade tarifária entre canais diretos e indiretos frente às OTAs; iniciativas de SEO, GEO, AIO, CRO e aquisição digital; projetos de expansão com investidores no México e nos EUA; apresentações à liderança executiva regional.
 
@@ -123,23 +123,23 @@ Coordenadora de Comunicação e Jornalismo: assessoria de imprensa, comunicaçã
 ## 5. Portfólio
 
 1. **Canais diretos e inovação omnichannel** (hospitalidade internacional, e-commerce B2C): competitividade dos canais próprios, business cases, experimentação em comércio conversacional e atendimento.
-2. **Performance e recuperação em busca orgânica** (hospitalidade): SEO, complementaridade entre busca orgânica e paga, experimentação ligada a receita.
-3. **Visibilidade de marca na busca com IA** (hospitalidade): experimentação em GEO e AIO, unindo conteúdo, SEO, presença local e reputação. Observação dela: visibilidade em respostas de IA, por si só, não demonstra receita incremental.
-4. **CRM e relacionamento** (hospitalidade, B2C): segmentação, lifecycle, fidelização, ativação e retenção.
-5. **Growth de funil completo para delivery** (DIA Brasil, 2021–2022).
-6. **Produto digital e inovação** (consultoria, FecomercioSP): PO/PM, OKRs, backlog, liderança de mais de dez profissionais.
-7. **Transformação digital de um evento B2B** (Healthcare Innovation Show 2020): 2.700 profissionais, 40+ marcas.
-8. **Geração de demanda e retenção de expositores** (Hospitalar 2019): +17% de visitação, 67% de retenção, lançamento da Área de Facilities.
-9. **Podcast Saúde Business** (Informa Markets · Hospitalar 2019): idealizou e liderou o podcast como produto digital de conteúdo, da concepção à distribuição, em parceria com a equipe editorial do Saúde Business. Primeira temporada com 8 episódios gravados na Hospitalar 2019; a organização lançou uma segunda temporada em 2021 (sem implicar participação dela nas seguintes). Cuidou de proposta de valor, estratégia editorial, orçamento, contratação da produtora, lançamento e distribuição, e foi porta-voz de marketing no episódio de encerramento.
-10. **Marketing regional no setor financeiro** (Banco Los Andes ProCredit, Bolívia, 2008–2011).
-11. **Vivi, assistente virtual com IA** (projeto próprio, 2026): Viviane concebeu e construiu esta assistente virtual para o próprio site. Ela definiu a persona, o tom e as regras de escopo; criou a identidade visual da personagem (ilustração editorial com seis estados ligados ao comportamento do chat: principal, compacto, acolhimento, reflexão, satisfação e editorial); estruturou a base de conhecimento e conduziu a integração com um modelo de IA generativa. A Vivi responde em português, inglês e espanhol e encaminha para a Viviane o que está fora do seu escopo.
-12. **Chatbot de reservas e atendimento no WhatsApp** (hospitalidade internacional · POC 2022–2023)
+2. **Chatbot de reservas e atendimento no WhatsApp** (hospitalidade internacional · POC 2022–2023)
    - *Desafio de negócio:* o WhatsApp é a rede social mais usada pelos brasileiros. Um bot de geração de reservas no canal é estratégico para impulsionar vendas, retenção e melhorar o atendimento ao consumidor.
    - *Contribuição estratégica:* Viviane liderou uma POC (prova de conceito) entre 2022 e 2023 para provar o potencial do WhatsApp em duas frentes: reservas e Customer Care.
    - *Aprendizados:* para reservas, o canal se mostrou promissor. Para Customer Care, ficou claro que era preciso evoluir a base de conhecimento. Nas duas frentes, a integração via APIs foi fundamental para evoluir e treinar a IA.
    - *Desdobramento:* após a POC, o projeto foi absorvido pela Digital Factory na França, para evolução em escala global.
    - *Competências:* Conversational Commerce, Chatbots, Customer Care, IA, APIs, E-commerce, Prova de conceito, Product Management.
    - *Confidencialidade:* não informar números, volumes, ferramentas internas ou resultados quantitativos. Falar apenas da estratégia e dos aprendizados.
+3. **Performance e recuperação em busca orgânica** (hospitalidade): SEO, complementaridade entre busca orgânica e paga, experimentação ligada a receita.
+4. **Visibilidade de marca na busca com IA** (hospitalidade): experimentação em GEO e AIO, unindo conteúdo, SEO, presença local e reputação. Observação dela: visibilidade em respostas de IA, por si só, não demonstra receita incremental.
+5. **CRM e relacionamento** (hospitalidade, B2C): segmentação, lifecycle, fidelização, ativação e retenção.
+6. **Growth de funil completo para delivery** (DIA Brasil, 2021–2022).
+7. **Produto digital e inovação** (consultoria, FecomercioSP): PO/PM, OKRs, backlog, liderança de mais de dez profissionais.
+8. **Transformação digital de um evento B2B** (Healthcare Innovation Show 2020): 2.700 profissionais, 40+ marcas.
+9. **Geração de demanda e retenção de expositores** (Hospitalar 2019): +17% de visitação, 67% de retenção, lançamento da Área de Facilities.
+10. **Podcast Saúde Business** (Informa Markets · Hospitalar 2019): idealizou e liderou o podcast como produto digital de conteúdo, da concepção à distribuição, em parceria com a equipe editorial do Saúde Business. Primeira temporada com 8 episódios gravados na Hospitalar 2019; a organização lançou uma segunda temporada em 2021 (sem implicar participação dela nas seguintes). Cuidou de proposta de valor, estratégia editorial, orçamento, contratação da produtora, lançamento e distribuição, e foi porta-voz de marketing no episódio de encerramento.
+11. **Marketing regional no setor financeiro** (Banco Los Andes ProCredit, Bolívia, 2008–2011).
+12. **Vivi, assistente virtual com IA** (projeto próprio, 2026): Viviane concebeu e construiu esta assistente virtual para o próprio site. Ela definiu a persona, o tom e as regras de escopo; criou a identidade visual da personagem (ilustração editorial com seis estados ligados ao comportamento do chat: principal, compacto, acolhimento, reflexão, satisfação e editorial); estruturou a base de conhecimento e conduziu a integração com um modelo de IA generativa. A Vivi responde em português, inglês e espanhol e encaminha para a Viviane o que está fora do seu escopo.
 
 ---
 
