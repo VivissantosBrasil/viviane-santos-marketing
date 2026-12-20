@@ -1,0 +1,38 @@
+# Publica o serviço de IA da Vivi na Cloudflare sempre que a pasta worker/
+# ou a base de conhecimento mudarem na branch main. Também pode ser rodado
+# à mão em Actions > "Publicar a Vivi" > Run workflow.
+name: Publicar a Vivi
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "worker/**"
+      - "assistente/base-conhecimento.md"
+      - ".github/workflows/deploy-vivi.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar dependências
+        run: npm ci
+        working-directory: worker
+      - name: Publicar na Cloudflare
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          secrets: |
+            ANTHROPIC_API_KEY
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

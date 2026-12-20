@@ -1,0 +1,23 @@
+# Serviço da Vivi: recebe as perguntas do site, consulta a IA e devolve a resposta.
+# A chave da API fica guardada como segredo na Cloudflare (nunca no código):
+#   npx wrangler secret put ANTHROPIC_API_KEY
+name = "vivi-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# A base de conhecimento é lida como texto no momento do deploy.
+[[rules]]
+type = "Text"
+globs = ["**/*.md"]
+fallthrough = true
+
+[vars]
+# Endereços que podem conversar com a Vivi (separados por vírgula).
+ALLOWED_ORIGINS = "https://vivissantosbrasil.github.io"
+
+# Limite de perguntas por visitante: 10 por minuto, para evitar abuso e custo.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 10, period = 60 }
