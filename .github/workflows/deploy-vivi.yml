@@ -1,6 +1,8 @@
 # Publica o serviço de IA da Vivi na Cloudflare sempre que a pasta worker/
 # ou a base de conhecimento mudarem na branch main. Também pode ser rodado
 # à mão em Actions > "Publicar a Vivi" > Run workflow.
+# Segredos do repositório: CLOUDFLAREAPIVIVIAI (token da Cloudflare),
+# CLOUDEKEYVIVIAI (chave da Anthropic) e, opcional, CLOUDFLARE_ACCOUNT_ID.
 name: Publicar a Vivi
 
 on:
@@ -29,10 +31,10 @@ jobs:
       - name: Publicar na Cloudflare
         uses: cloudflare/wrangler-action@v3
         with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          apiToken: ${{ secrets.CLOUDFLAREAPIVIVIAI }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: worker
           secrets: |
             ANTHROPIC_API_KEY
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.CLOUDEKEYVIVIAI }}

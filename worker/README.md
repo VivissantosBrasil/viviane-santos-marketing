@@ -8,9 +8,9 @@ O workflow `.github/workflows/deploy-vivi.yml` publica o serviço sozinho. Basta
 
 | Nome | Onde pegar |
 |---|---|
-| `CLOUDFLARE_API_TOKEN` | Cloudflare > *My Profile > API Tokens > Create Token*, modelo **Edit Cloudflare Workers** |
-| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare > *Workers & Pages*: o Account ID aparece na coluna da direita |
-| `ANTHROPIC_API_KEY` | [console.anthropic.com](https://console.anthropic.com/) > *API Keys* (com alguns dólares de crédito) |
+| `CLOUDFLAREAPIVIVIAI` | Cloudflare > *My Profile > API Tokens > Create Token*, modelo **Edit Cloudflare Workers** |
+| `CLOUDFLARE_ACCOUNT_ID` (opcional) | Cloudflare > *Workers & Pages*: o Account ID aparece na coluna da direita |
+| `CLOUDEKEYVIVIAI` | [console.anthropic.com](https://console.anthropic.com/) > *API Keys* (com alguns dólares de crédito) |
 
 Depois, faça o merge na `main`: o workflow roda sozinho (ou em *Actions > Publicar a Vivi > Run workflow*, se a `main` for a branch padrão do repositório). O endereço do serviço aparece no log, algo como `https://vivi-api.SEU-SUBDOMINIO.workers.dev`. Coloque-o em `window.VIVI_API` no `index.html`.
 
