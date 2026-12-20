@@ -12,7 +12,7 @@ O workflow `.github/workflows/deploy-vivi.yml` publica o serviço sozinho. Basta
 | `CLOUDFLARE_ACCOUNT_ID` | Cloudflare > *Workers & Pages*: o Account ID aparece na coluna da direita |
 | `ANTHROPIC_API_KEY` | [console.anthropic.com](https://console.anthropic.com/) > *API Keys* (com alguns dólares de crédito) |
 
-Depois, em *Actions > Publicar a Vivi > Run workflow*. O endereço do serviço aparece no log, algo como `https://vivi-api.SEU-SUBDOMINIO.workers.dev`. Coloque-o em `window.VIVI_API` no `index.html`.
+Depois, faça o merge na `main`: o workflow roda sozinho (ou em *Actions > Publicar a Vivi > Run workflow*, se a `main` for a branch padrão do repositório). O endereço do serviço aparece no log, algo como `https://vivi-api.SEU-SUBDOMINIO.workers.dev`. Coloque-o em `window.VIVI_API` no `index.html`.
 
 ## Instalação pelo terminal (alternativa, cerca de 10 minutos)
 
