@@ -28,13 +28,35 @@ jobs:
       - name: Instalar dependências
         run: npm ci
         working-directory: worker
+      # Publica primeiro e depois guarda a chave (um Worker novo precisa existir
+      # antes de receber segredos). Erros viram anotações visíveis no resumo.
       - name: Publicar na Cloudflare
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLAREAPIVIVIAI }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          workingDirectory: worker
-          secrets: |
-            ANTHROPIC_API_KEY
+        working-directory: worker
         env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLAREAPIVIVIAI }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || unset CLOUDFLARE_ACCOUNT_ID
+          set +e
+          npx wrangler deploy > deploy.log 2>&1; code=$?
+          set -e
+          cat deploy.log
+          if [ "$code" != "0" ]; then
+            grep -v "^\s*$" deploy.log | tail -15 | sed 's/^/::error::/'
+            exit 1
+          fi
+          grep -o "https://[^ ]*workers.dev" deploy.log | sed 's/^/::notice::Endereço da Vivi: /' || true
+      - name: Guardar a chave da Anthropic
+        working-directory: worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLAREAPIVIVIAI }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.CLOUDEKEYVIVIAI }}
+        run: |
+          [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || unset CLOUDFLARE_ACCOUNT_ID
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "::error::Segredo CLOUDEKEYVIVIAI vazio ou ausente"; exit 1; }
+          set +e
+          printf '%s' "$ANTHROPIC_API_KEY" | npx wrangler secret put ANTHROPIC_API_KEY > secret.log 2>&1; code=$?
+          set -e
+          cat secret.log
+          if [ "$code" != "0" ]; then grep -v "^\s*$" secret.log | tail -10 | sed 's/^/::error::/'; exit 1; fi
