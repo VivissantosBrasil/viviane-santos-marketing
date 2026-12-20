@@ -2,7 +2,19 @@
 
 Pequeno serviço na Cloudflare que recebe as perguntas do site, consulta o Claude com a base de conhecimento (`assistente/base-conhecimento.md`) e devolve a resposta. A chave da API fica guardada na Cloudflare e nunca aparece no site.
 
-## Instalação (uma vez, cerca de 10 minutos)
+## Instalação pelo GitHub (recomendado, funciona pelo celular)
+
+O workflow `.github/workflows/deploy-vivi.yml` publica o serviço sozinho. Basta cadastrar três segredos no repositório, em *Settings > Secrets and variables > Actions > New repository secret*:
+
+| Nome | Onde pegar |
+|---|---|
+| `CLOUDFLARE_API_TOKEN` | Cloudflare > *My Profile > API Tokens > Create Token*, modelo **Edit Cloudflare Workers** |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare > *Workers & Pages*: o Account ID aparece na coluna da direita |
+| `ANTHROPIC_API_KEY` | [console.anthropic.com](https://console.anthropic.com/) > *API Keys* (com alguns dólares de crédito) |
+
+Depois, em *Actions > Publicar a Vivi > Run workflow*. O endereço do serviço aparece no log, algo como `https://vivi-api.SEU-SUBDOMINIO.workers.dev`. Coloque-o em `window.VIVI_API` no `index.html`.
+
+## Instalação pelo terminal (alternativa, cerca de 10 minutos)
 
 Você vai precisar de uma conta gratuita na [Cloudflare](https://dash.cloudflare.com/sign-up), de uma chave da API da Anthropic ([console.anthropic.com](https://console.anthropic.com/), em *API Keys*, com alguns dólares de crédito) e do [Node.js](https://nodejs.org/) instalado.
 
