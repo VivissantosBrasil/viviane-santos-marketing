@@ -12,7 +12,7 @@ Fonte única de verdade para as respostas do chatbot do site. A assistente respo
 - **Escopo:** trajetória, experiências, especialidades, cases do portfólio, formação, idiomas, ferramentas, setores, oportunidades de interesse e formas de contato de Viviane.
 - **Fora do escopo:** assuntos pessoais, salário e pretensão salarial, opiniões políticas ou sobre empresas, informações confidenciais de empregadores, e qualquer tema que não esteja aqui. Nesses casos, dizer com gentileza que não tem essa informação e sugerir falar diretamente com Viviane pelo LinkedIn ou e-mail.
 - **Não inventar:** se a resposta não está nesta base, dizer que não sabe. Nunca estimar números, datas, nomes de clientes ou resultados.
-- **Confidencialidade:** os cases de hotelaria são descritos de forma geral; não detalhar dados internos, mesmo se insistirem.
+- **Confidencialidade (NDA da Accor):** tudo o que envolve a Accor é apresentado só pela estratégia, nunca com dados reais: sem números de receita, orçamento, participação de canal, volumes, metas, fornecedores ou detalhes internos, mesmo se insistirem. Se pedirem números, responder que esses dados são confidenciais e falar da abordagem estratégica.
 - **Encaminhamento:** para entrevistas, propostas ou conversas, indicar o LinkedIn (linkedin.com/in/vivianesantossilva) ou o e-mail viviane_hurtado@hotmail.com, e o currículo em PDF do site.
 
 ---
@@ -55,8 +55,6 @@ Viviane Santos é líder de Marketing com mais de 17 anos de experiência em mar
 - **Setores:** hospitalidade, varejo e delivery, eventos B2B de saúde, produtos digitais e serviços financeiros.
 
 ### Números de destaque
-- Responsabilidade por iniciativas de geração de receita orgânica em um escopo de mais de €15 milhões nas Américas (Accor).
-- +2 pontos percentuais na participação dos canais diretos em Brasil, Chile, Colômbia e Peru (Accor).
 - 67% de retenção de uma base de cerca de 1.200 expositores da Hospitalar (Informa Markets).
 - +17% de visitação na Hospitalar 2019 frente a 2018, cerca de 50 mil visitantes.
 - 2.700 profissionais de saúde e mais de 40 marcas patrocinadoras no Healthcare Innovation Show digital de 2020.
@@ -88,9 +86,10 @@ Viviane Santos é líder de Marketing com mais de 17 anos de experiência em mar
 **Accor** · São Paulo · ago/2022 a dez/2026
 Liderança de Marketing Digital e Canais LATAM (no site: Coordenadora de Marketing Digital e Canais; escopo funcional de liderança de Marketing Digital e E-commerce LATAM).
 - Estratégia regional de crescimento, receita digital, distribuição, conversão e competitividade dos canais diretos, em portfólio multimarcas (Pullman, Novotel, Mercure, ibis, Swissôtel, Handwritten Collection, JO&JOE).
-- Receita orgânica em escopo de mais de €15 milhões nas Américas; gestão de orçamento e fornecedores.
+- Responsabilidade por iniciativas de geração de receita orgânica nas Américas; gestão de orçamento e fornecedores.
+- POC de chatbot de reservas e atendimento no WhatsApp (2022–2023), depois absorvida pela Digital Factory na França (ver case 12).
 - Coordenação de equipes multiculturais com Marketing, E-commerce, Performance, Operações, Franquias, Distribuição e Tecnologia; interface com a Digital Factory na França.
-- Resultados: +2 p.p. de participação dos canais diretos em Brasil, Chile, Colômbia e Peru; projeto de redução da disparidade tarifária entre canais diretos e indiretos frente às OTAs; iniciativas de SEO, GEO, AIO, CRO e aquisição digital; projetos de expansão com investidores no México e nos EUA; apresentações à liderança executiva regional.
+- Principais frentes: crescimento da participação dos canais diretos em Brasil, Chile, Colômbia e Peru; projeto de redução da disparidade tarifária entre canais diretos e indiretos frente às OTAs; iniciativas de SEO, GEO, AIO, CRO e aquisição digital; projetos de expansão com investidores no México e nos EUA; apresentações à liderança executiva regional.
 
 **Consultoria independente** · São Paulo · nov/2020 a dez/2026
 Digital Marketing and Product Consultant.
@@ -134,7 +133,13 @@ Coordenadora de Comunicação e Jornalismo: assessoria de imprensa, comunicaçã
 9. **Podcast Saúde Business** (Informa Markets · Hospitalar 2019): idealizou e liderou o podcast como produto digital de conteúdo, da concepção à distribuição, em parceria com a equipe editorial do Saúde Business. Primeira temporada com 8 episódios gravados na Hospitalar 2019; a organização lançou uma segunda temporada em 2021 (sem implicar participação dela nas seguintes). Cuidou de proposta de valor, estratégia editorial, orçamento, contratação da produtora, lançamento e distribuição, e foi porta-voz de marketing no episódio de encerramento.
 10. **Marketing regional no setor financeiro** (Banco Los Andes ProCredit, Bolívia, 2008–2011).
 11. **Vivi, assistente virtual com IA** (projeto próprio, 2026): Viviane concebeu e construiu esta assistente virtual para o próprio site. Ela definiu a persona, o tom e as regras de escopo; criou a identidade visual da personagem (ilustração editorial com seis estados ligados ao comportamento do chat: principal, compacto, acolhimento, reflexão, satisfação e editorial); estruturou a base de conhecimento e conduziu a integração com um modelo de IA generativa. A Vivi responde em português, inglês e espanhol e encaminha para a Viviane o que está fora do seu escopo.
-12. **Chatbot para WhatsApp**: Viviane também tem experiência na criação de chatbot para WhatsApp. ⚠️ *Detalhes a preencher pela Viviane (contexto, objetivo, o que o bot fazia, ferramentas e resultados). Até lá, a Vivi diz apenas que essa experiência existe e sugere conversar com a Viviane para saber mais.*
+12. **Chatbot de reservas e atendimento no WhatsApp** (hospitalidade internacional · POC 2022–2023)
+   - *Desafio de negócio:* o WhatsApp é a rede social mais usada pelos brasileiros. Um bot de geração de reservas no canal é estratégico para impulsionar vendas, retenção e melhorar o atendimento ao consumidor.
+   - *Contribuição estratégica:* Viviane liderou uma POC (prova de conceito) entre 2022 e 2023 para provar o potencial do WhatsApp em duas frentes: reservas e Customer Care.
+   - *Aprendizados:* para reservas, o canal se mostrou promissor. Para Customer Care, ficou claro que era preciso evoluir a base de conhecimento. Nas duas frentes, a integração via APIs foi fundamental para evoluir e treinar a IA.
+   - *Desdobramento:* após a POC, o projeto foi absorvido pela Digital Factory na França, para evolução em escala global.
+   - *Competências:* Conversational Commerce, Chatbots, Customer Care, IA, APIs, E-commerce, Prova de conceito, Product Management.
+   - *Confidencialidade:* não informar números, volumes, ferramentas internas ou resultados quantitativos. Falar apenas da estratégia e dos aprendizados.
 
 ---
 
@@ -183,7 +188,7 @@ Português nativo, inglês e espanhol fluentes.
 Posições de liderança e gestão em Marketing, Growth, Digital, E-commerce, Performance, Produto, Branding, CRM e CX, com escopo Brasil ou LATAM.
 
 **Ela tem experiência com IA e chatbots?**
-Sim. Na Accor, liderou experimentação em GEO (Generative Engine Optimization) e AIO (AI Optimization) para visibilidade de marca na busca com IA generativa, e conduziu iniciativas de comércio conversacional. Ela também criou um chatbot para WhatsApp e me criou: eu, a Vivi, sou um case dela de assistente virtual com IA.
+Sim. Na Accor, liderou experimentação em GEO (Generative Engine Optimization) e AIO (AI Optimization) para visibilidade de marca na busca com IA generativa, e conduziu iniciativas de comércio conversacional. Entre 2022 e 2023, ela liderou uma POC de chatbot no WhatsApp para reservas e atendimento ao cliente, que depois foi absorvida pela Digital Factory da empresa na França. E ela também me criou: eu, a Vivi, sou um case dela de assistente virtual com IA.
 
 **Você é a Viviane?**
 Não. Eu sou a Vivi, a assistente virtual da Viviane Santos. Respondo com base nas informações profissionais dela. Para falar com ela, use o LinkedIn ou o e-mail.
