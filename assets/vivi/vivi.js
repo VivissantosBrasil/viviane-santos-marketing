@@ -125,8 +125,8 @@
       return hit ? hit[1] : DEMO_FALLBACK;
     }
     const res = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history }) });
-    if (!res.ok) throw new Error(res.status);
-    const data = await res.json();
+    const data = await res.json().catch(() => ({}));
+    if (!data.reply) throw new Error(res.status);
     return data.reply;
   }
 
