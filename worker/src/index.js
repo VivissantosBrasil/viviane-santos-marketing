@@ -46,6 +46,20 @@ function cleanMessages(input) {
   return msgs.map(m => ({ role: m.role, content: m.content.trim() }));
 }
 
+// Registro anônimo da pergunta, para ver o que as pessoas mais perguntam.
+// Não guarda IP nem dados do visitante; e-mails e números de telefone são apagados do texto.
+function logQuestion(messages) {
+  const text = messages[messages.length - 1].content
+    .replace(/[^\s@]+@[^\s@]+\.[^\s@]+/g, "[e-mail]")
+    .replace(/\+?\d[\d\s().-]{6,}\d/g, m => (m.replace(/\D/g, "").length >= 9 ? "[número]" : m))
+    .slice(0, 300);
+  console.log(JSON.stringify({
+    evento: "pergunta",
+    pergunta: text,
+    turno: Math.ceil(messages.length / 2),
+  }));
+}
+
 export default {
   async fetch(request, env) {
     const headers = cors(request.headers.get("Origin") || "", env);
@@ -63,6 +77,8 @@ export default {
     try { body = await request.json(); } catch { return json({ error: "json" }, 400, headers); }
     const messages = cleanMessages(body && body.messages);
     if (!messages) return json({ error: "messages" }, 400, headers);
+
+    logQuestion(messages);
 
     const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
     try {

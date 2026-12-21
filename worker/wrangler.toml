@@ -21,3 +21,12 @@ ALLOWED_ORIGINS = "https://vivissantosbrasil.github.io"
 name = "LIMITER"
 namespace_id = "1001"
 simple = { limit = 10, period = 60 }
+
+# Registros (Workers Logs): guardam só as perguntas anônimas que o código registra.
+# invocation_logs = false evita guardar dados da requisição, como IP e navegador.
+# Para ver: Cloudflare > Workers & Pages > vivi-api > Observability (ou Logs).
+[observability]
+enabled = true
+
+[observability.logs]
+invocation_logs = false

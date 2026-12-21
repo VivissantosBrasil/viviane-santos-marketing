@@ -774,5 +774,18 @@ footer{background:var(--az);color:var(--areia);font-size:14px;border-top:1px sol
   window.VIVI_API = 'https://vivi-api.fancy-lab-0cc5.workers.dev';
 </script>
 <script src="assets/vivi/vivi.js" defer></script>
+<script>
+  // Estatísticas de visitas (Cloudflare Web Analytics, sem cookies).
+  // Cole aqui o token que a Cloudflare mostra em Web Analytics > Add a site. Vazio = desligado.
+  (function () {
+    var token = '';
+    if (!token) return;
+    var s = document.createElement('script');
+    s.defer = true;
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: token }));
+    document.body.appendChild(s);
+  })();
+</script>
 </body>
 </html>

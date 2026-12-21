@@ -46,3 +46,9 @@ Edite `assistente/base-conhecimento.md` e rode `npx wrangler deploy` de novo. O 
 - Perguntas de até 1.000 caracteres e conversas de até 20 mensagens.
 - Modelo: Claude Opus 5.5 com esforço baixo (respostas rápidas e econômicas). Se o modelo recusar uma pergunta por segurança, o pedido é refeito automaticamente em outro modelo (`fallbacks: "default"`).
 - Sugestão: na Anthropic, defina um limite de gasto mensal em *Settings > Limits*.
+
+## Estatísticas
+
+- **Perguntas feitas à Vivi:** cada pergunta é registrada sem IP nem dados do visitante (e-mails e telefones digitados são trocados por `[e-mail]` e `[número]`). Para ver: Cloudflare > *Workers & Pages* > `vivi-api` > *Observability* (ou *Logs*). No plano gratuito, os registros ficam guardados por alguns dias.
+- **Quantidade de conversas por dia:** `vivi-api` > *Metrics*.
+- **Visitas ao site:** Cloudflare Web Analytics. Em *Analytics & Logs > Web Analytics > Add a site*, informe `vivissantosbrasil.github.io`, copie o token do código que aparece e cole em `var token = ''` no fim do `index.html`.
