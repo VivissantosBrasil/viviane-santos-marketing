@@ -10,22 +10,18 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#03142E">
 
-<!--
-  IDIOMAS: esta é a versão em português (raiz do site).
-  Para publicar inglês e espanhol depois:
-  1. Copie este arquivo para /en/index.html e /es/index.html e traduza todo o conteúdo visível e os metadados.
-  2. Troque lang="pt-BR" por lang="en" ou lang="es" e og:locale por en_US ou es_ES.
-  3. Descomente os links abaixo (nos três arquivos) e o seletor de idioma no menu.
-  4. Endereço final já aplicado abaixo (troque se usar um domínio próprio).
-  <link rel="alternate" hreflang="pt-BR" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/">
-  <link rel="alternate" hreflang="en" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/en/">
-  <link rel="alternate" hreflang="es" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/es/">
-  <link rel="alternate" hreflang="x-default" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/">
--->
-  <link rel="canonical" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/">
+<!-- IDIOMAS: versão em português (raiz do site). Inglês em /en/ e espanhol em /es/, com o mesmo layout.
+     Ao mudar um texto aqui, atualize também en/index.html e es/index.html. -->
+<link rel="alternate" hreflang="pt-BR" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/">
+<link rel="alternate" hreflang="en" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/en/">
+<link rel="alternate" hreflang="es" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/es/">
+<link rel="alternate" hreflang="x-default" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/">
+<link rel="canonical" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/">
 
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_LA">
 <meta property="og:title" content="Viviane Santos: Líder de Marketing LATAM">
 <meta property="og:description" content="Estratégia de marketing para o crescimento de negócios. Growth, E-commerce, SEO, busca com IA, CRM e Product Marketing no Brasil e na América Latina.">
 <meta name="twitter:card" content="summary">
@@ -88,7 +84,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);ma
 .brand span{font-size:14px;line-height:1.2;color:var(--areia)}
 .brand span b{display:block;font-family:var(--serif);font-size:19px;font-weight:500;color:var(--papel)}
 .links{display:flex;gap:2px;align-items:center}
-.links a{text-decoration:none;font-size:15px;padding:10px 11px;border-radius:4px;color:var(--areia)}
+.links a{white-space:nowrap;text-decoration:none;font-size:15px;padding:10px 11px;border-radius:4px;color:var(--areia)}
 .links a:hover,.links a.on{color:var(--ouro)}
 .lang{display:flex;gap:4px;margin-left:8px;padding-left:12px;border-left:1px solid var(--line);font-size:14px}
 .lang a{padding:6px 8px}
@@ -264,13 +260,11 @@ footer{background:var(--az);color:var(--areia);font-size:14px;border-top:1px sol
       <a href="#trajetoria">Trajetória</a>
       <a href="#formacao">Formação</a>
       <a href="#contato">Contato</a>
-      <!-- Seletor de idioma: descomente quando /en/ e /es/ estiverem prontos.
-      <div class="lang" aria-label="Idioma">
+      <div class="lang" role="group" aria-label="Idioma">
         <a href="./" aria-current="true" hreflang="pt-BR" lang="pt-BR">PT</a>
         <a href="en/" hreflang="en" lang="en">EN</a>
         <a href="es/" hreflang="es" lang="es">ES</a>
       </div>
-      -->
     </div>
   </div>
 </nav>
