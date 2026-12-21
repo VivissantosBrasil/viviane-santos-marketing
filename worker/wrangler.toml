@@ -22,6 +22,11 @@ name = "LIMITER"
 namespace_id = "1001"
 simple = { limit = 10, period = 60 }
 
+# Histórico das perguntas anônimas, para baixar em CSV em /perguntas.csv?senha=...
+# Sem "id": a Cloudflare cria o espaço sozinha no primeiro deploy.
+[[kv_namespaces]]
+binding = "PERGUNTAS"
+
 # Registros (Workers Logs): guardam só as perguntas anônimas que o código registra.
 # invocation_logs = false evita guardar dados da requisição, como IP e navegador.
 # Para ver: Cloudflare > Workers & Pages > vivi-api > Observability (ou Logs).

@@ -2,7 +2,8 @@
 # ou a base de conhecimento mudarem na branch main. Também pode ser rodado
 # à mão em Actions > "Publicar a Vivi" > Run workflow.
 # Segredos do repositório: CLOUDFLAREAPIVIVIAI (token da Cloudflare),
-# CLOUDEKEYVIVIAI (chave da Anthropic) e, opcional, CLOUDFLARE_ACCOUNT_ID.
+# CLOUDEKEYVIVIAI (chave da Anthropic), opcional CLOUDFLARE_ACCOUNT_ID e
+# SENHAPERGUNTAS (senha para baixar as perguntas em /perguntas.csv).
 name: Publicar a Vivi
 
 on:
@@ -60,3 +61,13 @@ jobs:
           set -e
           cat secret.log
           if [ "$code" != "0" ]; then grep -v "^\s*$" secret.log | tail -10 | sed 's/^/::error::/'; exit 1; fi
+      - name: Guardar a senha das perguntas
+        working-directory: worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLAREAPIVIVIAI }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SENHA: ${{ secrets.SENHAPERGUNTAS }}
+        run: |
+          [ -n "$CLOUDFLARE_ACCOUNT_ID" ] || unset CLOUDFLARE_ACCOUNT_ID
+          if [ -z "$SENHA" ]; then echo "::notice::Sem SENHAPERGUNTAS: download das perguntas desligado"; exit 0; fi
+          printf '%s' "$SENHA" | npx wrangler secret put SENHA_PERGUNTAS > senha.log 2>&1 || { grep -v "^\s*$" senha.log | tail -10 | sed 's/^/::error::/'; exit 1; }

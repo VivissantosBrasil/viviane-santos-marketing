@@ -50,5 +50,6 @@ Edite `assistente/base-conhecimento.md` e rode `npx wrangler deploy` de novo. O 
 ## Estatísticas
 
 - **Perguntas feitas à Vivi:** cada pergunta é registrada sem IP nem dados do visitante (e-mails e telefones digitados são trocados por `[e-mail]` e `[número]`). Para ver: Cloudflare > *Workers & Pages* > `vivi-api` > *Observability* (ou *Logs*). No plano gratuito, os registros ficam guardados por alguns dias.
+- **Baixar as perguntas (CSV, abre no Excel ou Google Planilhas):** crie o segredo `SENHAPERGUNTAS` no repositório com uma senha sua e faça um novo deploy. Depois, abra `https://vivi-api.fancy-lab-0cc5.workers.dev/perguntas.csv?senha=SUA-SENHA`. O histórico fica guardado sem prazo no KV da Cloudflare (espaço `PERGUNTAS`, criado sozinho no deploy).
 - **Quantidade de conversas por dia:** `vivi-api` > *Metrics*.
 - **Visitas ao site:** Cloudflare Web Analytics. Em *Analytics & Logs > Web Analytics > Add a site*, informe `vivissantosbrasil.github.io`, copie o token do código que aparece e cole em `var token = ''` no fim do `index.html`.

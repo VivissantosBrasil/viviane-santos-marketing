@@ -48,20 +48,75 @@ function cleanMessages(input) {
 
 // Registro anônimo da pergunta, para ver o que as pessoas mais perguntam.
 // Não guarda IP nem dados do visitante; e-mails e números de telefone são apagados do texto.
-function logQuestion(messages) {
-  const text = messages[messages.length - 1].content
+function cleanQuestion(messages) {
+  return messages[messages.length - 1].content
     .replace(/[^\s@]+@[^\s@]+\.[^\s@]+/g, "[e-mail]")
     .replace(/\+?\d[\d\s().-]{6,}\d/g, m => (m.replace(/\D/g, "").length >= 9 ? "[número]" : m))
     .slice(0, 300);
-  console.log(JSON.stringify({
-    evento: "pergunta",
-    pergunta: text,
-    turno: Math.ceil(messages.length / 2),
-  }));
+}
+
+// Guarda a pergunta no KV (histórico sem prazo), para baixar depois em CSV.
+async function saveQuestion(env, pergunta, turno) {
+  if (!env.PERGUNTAS) return;
+  const t = new Date().toISOString();
+  const key = `p:${t}:${crypto.randomUUID().slice(0, 8)}`;
+  try {
+    await env.PERGUNTAS.put(key, "1", { metadata: { t, q: pergunta, n: turno } });
+  } catch (e) {
+    console.error("falha ao guardar pergunta:", e.message);
+  }
+}
+
+const csvCell = v => {
+  let s = String(v ?? "");
+  if (/^[=+\-@]/.test(s)) s = "'" + s; // evita fórmulas ao abrir no Excel
+  return `"${s.replace(/"/g, '""')}"`;
+};
+
+async function sameText(a, b) {
+  const enc = new TextEncoder();
+  const [ha, hb] = await Promise.all([a, b].map(x => crypto.subtle.digest("SHA-256", enc.encode(x))));
+  return crypto.subtle.timingSafeEqual(ha, hb);
+}
+
+// GET /perguntas.csv?senha=... baixa todas as perguntas guardadas.
+async function exportQuestions(request, env, url) {
+  const text = (body, status) => new Response(body, { status, headers: { "Content-Type": "text/plain; charset=utf-8" } });
+  if (!env.PERGUNTAS || !env.SENHA_PERGUNTAS) return text("Download ainda não configurado.", 404);
+  if (env.LIMITER) {
+    const ip = request.headers.get("CF-Connecting-IP") || "anon";
+    const { success } = await env.LIMITER.limit({ key: "csv:" + ip });
+    if (!success) return text("Muitas tentativas. Aguarde um minuto.", 429);
+  }
+  if (!(await sameText(url.searchParams.get("senha") || "", env.SENHA_PERGUNTAS))) return text("Senha incorreta.", 401);
+
+  const fmt = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", dateStyle: "short", timeStyle: "short" });
+  const rows = [["Data e hora (Brasília)", "Pergunta", "Nº da pergunta na conversa"].map(csvCell).join(";")];
+  let cursor;
+  do {
+    const page = await env.PERGUNTAS.list({ prefix: "p:", cursor });
+    for (const k of page.keys) {
+      const m = k.metadata || {};
+      rows.push([m.t ? fmt.format(new Date(m.t)) : "", m.q, m.n].map(csvCell).join(";"));
+    }
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+
+  const day = new Date().toISOString().slice(0, 10);
+  return new Response("\uFEFF" + rows.join("\r\n") + "\r\n", {
+    headers: {
+      "Content-Type": "text/csv; charset=utf-8",
+      "Content-Disposition": `attachment; filename="perguntas-vivi-${day}.csv"`,
+      "Cache-Control": "no-store",
+    },
+  });
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (request.method === "GET" && url.pathname === "/perguntas.csv") return exportQuestions(request, env, url);
+
     const headers = cors(request.headers.get("Origin") || "", env);
     if (!headers) return new Response("Origem não permitida", { status: 403 });
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
@@ -78,7 +133,10 @@ export default {
     const messages = cleanMessages(body && body.messages);
     if (!messages) return json({ error: "messages" }, 400, headers);
 
-    logQuestion(messages);
+    const pergunta = cleanQuestion(messages);
+    const turno = Math.ceil(messages.length / 2);
+    console.log(JSON.stringify({ evento: "pergunta", pergunta, turno }));
+    ctx.waitUntil(saveQuestion(env, pergunta, turno));
 
     const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
     try {
