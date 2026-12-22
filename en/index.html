@@ -135,6 +135,17 @@ nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);ma
 .multi h3{font-size:21px;margin-bottom:6px;color:var(--ouro)}
 .multi p{margin:0}
 @media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.portrait{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:6px;margin-top:28px}
+.world{grid-column:1/-1;border-top:1px solid #C79B4666;padding-top:clamp(28px,4vw,48px)}
+.world h3{font-size:clamp(28px,2.8vw,36px);margin-bottom:10px}
+.world svg{display:block;width:100%;height:auto;margin:20px 0 24px}
+.world text{font:600 23px var(--sans);fill:var(--papel);paint-order:stroke;stroke:var(--noite);stroke-width:12px;stroke-linejoin:round}
+.world dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px clamp(28px,5vw,72px)}
+.world dt{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mute)}
+.world dt i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--papel)}
+.world dt i.t{background:var(--ouro);box-shadow:0 0 0 3px var(--noite),0 0 0 4.5px var(--ouro)}
+.world dd{margin:4px 0 0;padding-left:22px;font-size:18px;line-height:1.45}
+@media(max-width:700px){.world text{font-size:40px;stroke-width:15px}.world dl{grid-template-columns:minmax(0,1fr)}}
 
 /* especialidades */
 .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
@@ -338,6 +349,7 @@ footer{background:var(--az);color:var(--areia);font-size:14px;border-top:1px sol
     <div>
       <h2 id="sobre-t">About me</h2>
       <p class="intro">I am a Marketing leader with more than 17 years of experience in communications, marketing management, product and digital transformation.</p>
+      <img class="portrait" src="../assets/sobre/viviane-santos.webp" width="880" height="880" loading="lazy" alt="Portrait of Viviane Santos">
     </div>
     <div>
       <p>I have built my career in multinational companies and Latin American markets, connecting local opportunities with global priorities.</p>
@@ -350,6 +362,32 @@ footer{background:var(--az);color:var(--areia);font-size:14px;border-top:1px sol
         <h3>Multicultural experience</h3>
         <p>Professional experience in Brazil and Bolivia; leadership of initiatives across Latin America; collaboration with international teams in the Americas and Europe, plus professional engagement in the Middle East and brand representation at international events.</p>
       </div>
+    </div>
+    <div class="world">
+      <h3>Where I have delivered projects</h3>
+      <p>Projects in 12 countries across the Americas, Europe and the Middle East, with direct and indirect teams in three of them.</p>
+      <svg viewBox="0 0 1160 836" role="img" aria-label="Map of the countries where Viviane has delivered projects: Brazil, Bolivia, Colombia, Uruguay, Mexico, USA, France, London (United Kingdom) and Dubai (United Arab Emirates). Projects with direct and indirect teams: Peru, Chile and Canada.">
+        <image href="../assets/sobre/mapa-projetos.svg" width="1160" height="836"/>
+        <g fill="none" stroke-linecap="round"><path stroke="#E8DABC" stroke-opacity=".6" stroke-width="1.8" d="M560 621Q512 585 448 578M560 621Q500 480 404 435M560 621Q555 665 508 696M560 621Q450 380 266 338M560 621Q490 340 304 208M560 621Q860 330 1123 299M560 621Q610 300 804 144M560 621Q585 270 788 127"/><path stroke="#C79B46" stroke-width="3" d="M560 621Q480 540 388 545M560 621Q490 625 429 686M560 621Q560 250 301 99"/></g>
+        <g fill="#F4ECD6" stroke="#141F39" stroke-width="3"><circle cx="448" cy="578" r="8"/><circle cx="560" cy="621" r="8"/><circle cx="404" cy="435" r="8"/><circle cx="508" cy="696" r="8"/><circle cx="266" cy="338" r="8"/><circle cx="304" cy="208" r="8"/><circle cx="1123" cy="299" r="8"/><circle cx="804" cy="144" r="8"/><circle cx="788" cy="127" r="8"/></g>
+        <g fill="#C79B46" stroke="#141F39" stroke-width="3"><circle cx="388" cy="545" r="17"/><circle cx="388" cy="545" r="9.5"/><circle cx="429" cy="686" r="17"/><circle cx="429" cy="686" r="9.5"/><circle cx="301" cy="99" r="17"/><circle cx="301" cy="99" r="9.5"/></g>
+        <text x="430" y="578" dy="0.75em" text-anchor="end">Bolivia</text>
+        <text x="578" y="621" dy="0.32em">Brazil</text>
+        <text x="362" y="545" dy="0.32em" text-anchor="end">Peru</text>
+        <text x="403" y="686" dy="0.32em" text-anchor="end">Chile</text>
+        <text x="386" y="435" dy="0.32em" text-anchor="end">Colombia</text>
+        <text x="526" y="696" dy="0.6em">Uruguay</text>
+        <text x="248" y="338" dy="0.6em" text-anchor="end">Mexico</text>
+        <text x="322" y="208" dy="0.32em">USA</text>
+        <text x="327" y="99" dy="0.32em">Canada</text>
+        <text x="1105" y="299" dy="0.32em" text-anchor="end">Dubai</text>
+        <text x="786" y="144" dy="0.95em" text-anchor="end">France</text>
+        <text x="770" y="127" dy="-0.05em" text-anchor="end">London</text>
+      </svg>
+      <dl>
+        <div><dt><i class="t"></i>Projects with direct and indirect teams</dt><dd>Peru, Chile and Canada</dd></div>
+        <div><dt><i></i>Projects delivered</dt><dd>Brazil, Bolivia, Colombia, Uruguay, Mexico, USA, France, London (United Kingdom) and Dubai (United Arab Emirates)</dd></div>
+      </dl>
     </div>
   </div>
 </section>
