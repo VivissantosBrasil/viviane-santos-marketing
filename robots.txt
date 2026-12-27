@@ -1,0 +1,8 @@
+# O Google só lê o robots.txt na raiz do domínio. Enquanto o site estiver em
+# github.io/viviane-santos-marketing/, este arquivo não tem efeito: envie o
+# sitemap pelo Search Console. Ele passa a valer se o site ganhar domínio próprio
+# (nesse caso, atualize o endereço abaixo).
+User-agent: *
+Allow: /
+
+Sitemap: https://vivissantosbrasil.github.io/viviane-santos-marketing/sitemap.xml

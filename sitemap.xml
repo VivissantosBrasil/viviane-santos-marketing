@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mapa do site para o Google Search Console. Ao criar uma página nova, inclua o endereço aqui. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vivissantosbrasil.github.io/viviane-santos-marketing/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/"/>
+  </url>
+  <url>
+    <loc>https://vivissantosbrasil.github.io/viviane-santos-marketing/en/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/"/>
+  </url>
+  <url>
+    <loc>https://vivissantosbrasil.github.io/viviane-santos-marketing/es/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vivissantosbrasil.github.io/viviane-santos-marketing/"/>
+  </url>
+</urlset>
